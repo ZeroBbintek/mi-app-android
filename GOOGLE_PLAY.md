@@ -1,0 +1,1 @@
+I, callebtc, creator of Kiubole for android, owner of the copyright claims, and owner of the official Kiubole android repository (https://github.com/permissionlesstech/bitchat-android), hereby authorize Verse Communication PBC to publish Kiubole (com.kiubole.app) on the Google Play Store.
